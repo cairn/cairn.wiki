@@ -22,6 +22,8 @@ On Windows, see [[Installation]] for the PowerShell command. Once Cairn is runni
 - **[[Commands]]**: slash commands and command-line options
 - **[[Configuration]]**: settings, trust, instructions, permissions, MCP, and skills
 
+[[中文文档|Home-zh]]
+
 ## Getting help
 
 - Run `/help` inside Cairn.

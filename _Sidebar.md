@@ -7,6 +7,23 @@
 - [[Commands]]
 - [[Configuration]]
 
+**Providers**
+
+- [[Anthropic|Provider-Anthropic]]
+- [[OpenAI|Provider-OpenAI]]
+- [[ChatGPT|Provider-ChatGPT]]
+- [[xAI|Provider-xAI]]
+- [[OpenRouter|Provider-OpenRouter]]
+- [[OpenGateway|Provider-OpenGateway]]
+- [[DeepSeek|Provider-DeepSeek]]
+- [[OpenCode Go|Provider-OpenCode-Go]]
+- [[Meta|Provider-Meta]]
+- [[Nous Portal|Provider-Nous-Portal]]
+- [[Cohere|Provider-Cohere]]
+- [[Ollama|Provider-Ollama]]
+- [[CLIProxyAPI|Provider-CLIProxyAPI]]
+- [[Custom providers|Provider-Custom]]
+
 **Links**
 
 - [Releases](https://github.com/cairn/cairn/releases)
@@ -21,3 +38,4 @@
 - [[使用 Cairn|Using-Cairn-zh]]
 - [[命令|Commands-zh]]
 - [[配置|Configuration-zh]]
+- [[提供商|Providers-zh]]

@@ -21,6 +21,7 @@ On Windows, see [[Installation]] for the PowerShell command. Once Cairn is runni
 - **[[Using Cairn]]**: shortcuts, approvals, plan mode, goals, and worktrees
 - **[[Commands]]**: slash commands and command-line options
 - **[[Configuration]]**: settings, trust, instructions, permissions, MCP, and skills
+- **[[Providers]]**: every provider Cairn supports, how to connect, and what to know
 
 [[中文文档|Home-zh]]
 

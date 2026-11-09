@@ -7,7 +7,7 @@ Cairn talks to every provider through one interface, so `/provider` lists them a
 - [[ChatGPT|Provider-ChatGPT]] (`chatgpt`): A ChatGPT subscription through the Responses API, with OAuth login and server-side search.
 - [[xAI|Provider-xAI]] (`x-si`): Grok models through the Responses API, with server-side search.
 - [[OpenRouter|Provider-OpenRouter]] (`openrouter`): OpenRouter's resale of many vendors under `vendor/model` ids.
-- [[OpenGateway|Provider-OpenGateway]] (`opengateway`): GitLawb OpenGateway's router, including its `auto` pick.
+- [[OpenGateway|Provider-OpenGateway]] (`opengateway`): GitLawb OpenGateway's resale of many vendors; its `auto` router is not offered.
 - [[DeepSeek|Provider-DeepSeek]] (`deepseek`): DeepSeek models through its Anthropic-compatible endpoint, with server-side search.
 - [[OpenCode Go|Provider-OpenCode-Go]] (`opencode-go`): OpenCode's Zen gateway, paid and free tiers on two surfaces.
 - [[Meta|Provider-Meta]] (`meta`): Meta's Muse models through the Meta Model API.

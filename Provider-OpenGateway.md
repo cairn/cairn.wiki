@@ -13,7 +13,7 @@ The catalog is the gateway's own `GET https://opengateway.gitlawb.com/v1/models`
 
 ## Notes
 
-- `auto` is a real entry: the gateway picks the cheapest capable model and bills the serving model's rate.
+- The gateway publishes an `auto` router, which picks the cheapest capable model and bills at that model's rate. Cairn does not offer it: a session on it could not say which model it is actually running.
 - Context windows are whatever the gateway publishes for that id, sometimes smaller than the model's canonical window, and reported as unknown when it publishes none.
 - If the catalog cannot be reached, only `mimo-v2.5-pro` is offered.
 - Images and tool support are not declared per entry, so nothing is inferred beyond the id.

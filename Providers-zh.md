@@ -7,7 +7,7 @@ Cairn 用同一套接口对接所有提供商，所以 `/provider` 会列出全�
 - [[ChatGPT|Provider-ChatGPT-zh]]（`chatgpt`）：通过 Responses API 使用 ChatGPT 订阅，OAuth 登录，支持服务端搜索。
 - [[xAI|Provider-xAI-zh]]（`x-si`）：通过 Responses API 调用 Grok 模型，支持服务端搜索。
 - [[OpenRouter|Provider-OpenRouter-zh]]（`openrouter`）：OpenRouter 转售的众多模型，id 为 `vendor/model`。
-- [[OpenGateway|Provider-OpenGateway-zh]]（`opengateway`）：GitLawb OpenGateway 的路由，包含 `auto` 自动选择。
+- [[OpenGateway|Provider-OpenGateway-zh]]（`opengateway`）：GitLawb OpenGateway 转售的众多模型；不提供它的 `auto` 路由。
 - [[DeepSeek|Provider-DeepSeek-zh]]（`deepseek`）：通过 Anthropic 兼容端点调用 DeepSeek 模型，支持服务端搜索。
 - [[OpenCode Go|Provider-OpenCode-Go-zh]]（`opencode-go`）：OpenCode 的 Zen 网关，付费与免费分别走两个入口。
 - [[Meta|Provider-Meta-zh]]（`meta`）：通过 Meta Model API 调用 Meta 的 Muse 模型。
